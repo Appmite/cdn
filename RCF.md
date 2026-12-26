@@ -1,0 +1,17 @@
+# RCF · Distribuição estática do AppmiteUI
+
+Este RCF especializado está subordinado ao [RCF global da organização Appmite](https://github.com/Appmite/RCF-transversal/blob/dev/RCF.md). Sua leitura, consulta e observância são obrigatórias em toda revisão. Em conflito prevalece o global. A revisão de impacto e as adaptações nos demais repositórios atingidos são condição de conclusão. Esta especificação define o destino e os critérios de aceite. O suporte comprovado depende das evidências indicadas.
+
+## A1. Fronteira
+
+O canal recebe somente artefatos imutáveis, minificados e aprovados para consumo por navegador, individuais ou consolidados. É vedado publicar site, HTML, demo, fontes internas, testes, ferramentas ou dependências não escolhidas. Documentação, RCF e licenças de gestão ficam fora da raiz servida. As informações obrigatórias de autoria e licença acompanham os artefatos conforme o respectivo formato.
+
+## A2. Endereçamento e proveniência
+
+O produtor identifica produto, versão exata, perfil, formato, dependências, arquivo, tamanho, MIME, licença e integridade. O endereço lógico segue produto / versão / perfil / arquivo. Composições recebem identidade própria e lista imutável de versões incluídas. Não substituir bytes em URL publicada, reutilizar versão para conteúdo diferente nem obrigar o consumidor individual a baixar uma composição. Preservar caminhos existentes. Mapear nomes e versões reais antes de anunciar endereços.
+
+HTML dos exemplos pertence ao consumidor e ao portal. SCSS/TSX permanece no pacote de origem. Para Vanilla, publicar só a parcela CSS utilizável e os recursos selecionados e, separadamente, JS nativo aplicável. Excluir código de componentes incompatíveis. Manter as provas e a relação de integridade por versão no registro do produtor.
+
+## A3. Aceite e retorno
+
+GitHub Pages em cdn.appmiteUI.jcem.pro é o destino planejado. Verificar URL, corpo, MIME, status de ausentes, CORS para cada tipo de consumo, cache frio e quente, compressão efetiva, integridade e ausência de fallback HTML em sucesso. Conferir conteúdo obtido contra o hash do produtor, uso independente e composição em origem distinta. Se a hospedagem não atender, registrar a lacuna e bloquear promoção. Em falha, apontar o consumidor à versão anterior preservada. FT-030 cobre offline no produtor, FT-033 o consumo e FT-039 a origem do release.
