@@ -15,3 +15,7 @@ HTML dos exemplos pertence ao consumidor e ao portal. SCSS/TSX permanece no paco
 ## A3. Aceite e retorno
 
 GitHub Pages em cdn.appmiteUI.jcem.pro é o destino planejado. Verificar URL, corpo, MIME, status de ausentes, CORS para cada tipo de consumo, cache frio e quente, compressão efetiva, integridade e ausência de fallback HTML em sucesso. Conferir conteúdo obtido contra o hash do produtor, uso independente e composição em origem distinta. Se a hospedagem não atender, registrar a lacuna e bloquear promoção. Em falha, apontar o consumidor à versão anterior preservada. FT-030 cobre offline no produtor, FT-033 o consumo e FT-039 a origem do release.
+
+## A4. Matriz de promoção
+
+Um perfil só pode ser anunciado depois da conferência de origem, conteúdo recebido e retorno ao conjunto anterior. Aplicar os [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md) conforme a [matriz local](PROMOCAO.md).
