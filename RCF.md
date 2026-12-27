@@ -31,3 +31,9 @@ Exigir do produtor o vínculo entre cada entrada e as propriedades CSS públicas
 ### A4.3 Seleção por componente
 
 Correlacionar os artefatos aprovados com o ID no [catálogo](https://github.com/Appmite/componentes/blob/dev/CATALOGO.md), versão e formato. Não inferir caminho público da grafia de um concorrente ou do ID de planejamento. Uma escolha avançada não deve carregar todos os itens das categorias anteriores. Dois aliases não justificam duas cópias do mesmo recurso na composição.
+
+### A4.4 Limite de publicação de temas
+
+Segundo o [contrato de temas](https://github.com/Appmite/RCF-transversal/blob/dev/TEMAS.md), somente as entradas dos dois padrões e respectivos modos pertencem à distribuição. Não catalogar, incorporar, concatenar, espelhar, reescrever ou referenciar por pré-carga os arquivos de temas adicionais. Cada identidade externa permanece em arquivo próprio sob gestão do consumidor. A folha externa não integra o grafo de publicação do canal.
+
+Conferir o pacote, a resposta descomprimida e os pedidos transitivos sem seleção externa. Preservar nomes e ordem de camadas públicas usados por folhas ausentes no build. Na prova de integração medir à parte o corpo escolhido pelo consumidor em cache frio e quente. Alternar modo sem requisitar outra folha do mesmo tema. Bloquear promoção por perda de contrato, colisão entre versões ou presença de tema adicional no canal.
