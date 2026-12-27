@@ -37,3 +37,11 @@ Correlacionar os artefatos aprovados com o ID no [catálogo](https://github.com/
 Segundo o [contrato de temas](https://github.com/Appmite/RCF-transversal/blob/dev/TEMAS.md), somente as entradas dos dois padrões e respectivos modos pertencem à distribuição. Não catalogar, incorporar, concatenar, espelhar, reescrever ou referenciar por pré-carga os arquivos de temas adicionais. Cada identidade externa permanece em arquivo próprio sob gestão do consumidor. A folha externa não integra o grafo de publicação do canal.
 
 Conferir o pacote, a resposta descomprimida e os pedidos transitivos sem seleção externa. Preservar nomes e ordem de camadas públicas usados por folhas ausentes no build. Na prova de integração medir à parte o corpo escolhido pelo consumidor em cache frio e quente. Alternar modo sem requisitar outra folha do mesmo tema. Bloquear promoção por perda de contrato, colisão entre versões ou presença de tema adicional no canal.
+
+### A4.5 Promoção compatível e reversão
+
+Na [homologação](https://github.com/Appmite/RCF-transversal/blob/dev/ENGENHARIA.md) exigir do produtor a relação imutável entre revisão, perfil, formato, IDs, operações, classe G3 comprovada, versão do contrato visual, estrutura, entradas e dependências. O registro pertence ao dossiê da entrega. Não criar requisição obrigatória no cliente.
+
+Antes de atualizar o endereço público conferir o conjunto no destino de ensaio, inclusive cache frio, cache anterior aquecido, falha de um fragmento e inversão das folhas. Instalar a mesma seleção em página incorporada sem adesão e em documento próprio. Comparar os nomes públicos e os efeitos computados após as transformações. Recusar a versão se o arquivo recebido conservar nomes mas perder o leitor, trocar a camada ou reintroduzir efeito global. A ausência de um tema externo no pacote é condição de conformidade.
+
+Manter endereços de versões imutáveis. Promover apenas a referência ao conjunto íntegro. Falha de ativo ou metadado exige sustar a promoção e preservar ou restabelecer a referência anterior, com sua própria relação de dependências. Verificar uma leitura nova e uma anterior em cache. Não servir bytes antigos sob identidade nova. Comunicar o estado para a documentação e a oferta sem atribuir ao canal a decisão de compatibilidade funcional.
