@@ -23,3 +23,7 @@ Um perfil só pode ser anunciado depois da conferência de origem, conteúdo rec
 ### A4.1 Superfície servida
 
 Pelo [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md), o canal recebe do produtor a referência da superfície e da versão aprovada quando houver efeito visual. Uma transferência inalterada não cria um segundo protótipo. Uma troca de fonte, estilo, codificação, ordem ou grafo de dependências exige reconferir o consumidor afetado. Identificar o custo de cada perfil conforme o [ensaio de entrega seletiva](CUSTO.md).
+
+### A4.2 Coexistência de folhas
+
+Exigir do produtor o vínculo entre cada entrada e as propriedades CSS públicas consumidas ou definidas. Testar duas versões e dois produtos nas duas ordens de carga, com e sem cache. A entrega não pode trocar o significado de nome abreviado, importar folha de documento sem opção explícita ou alterar a cor de um elemento externo. A [reconstrução de ButtonX](https://github.com/Appmite/componentes/blob/dev/acervo/6c4449e/README.md) é um caso negativo. Acervo histórico, originais de demonstração e protótipos ficam fora da seleção de release. Erro de entrega não pode devolver outro formato como sucesso nem divulgar parâmetros privados.
