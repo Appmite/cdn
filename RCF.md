@@ -27,3 +27,7 @@ Pelo [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTO
 ### A4.2 Coexistência de folhas
 
 Exigir do produtor o vínculo entre cada entrada e as propriedades CSS públicas consumidas ou definidas. Testar duas versões e dois produtos nas duas ordens de carga, com e sem cache. A entrega não pode trocar o significado de nome abreviado, importar folha de documento sem opção explícita ou alterar a cor de um elemento externo. A [reconstrução de ButtonX](https://github.com/Appmite/componentes/blob/dev/acervo/6c4449e/README.md) é um caso negativo. Acervo histórico, originais de demonstração e protótipos ficam fora da seleção de release. Erro de entrega não pode devolver outro formato como sucesso nem divulgar parâmetros privados.
+
+### A4.3 Seleção por componente
+
+Correlacionar os artefatos aprovados com o ID no [catálogo](https://github.com/Appmite/componentes/blob/dev/CATALOGO.md), versão e formato. Não inferir caminho público da grafia de um concorrente ou do ID de planejamento. Uma escolha avançada não deve carregar todos os itens das categorias anteriores. Dois aliases não justificam duas cópias do mesmo recurso na composição.
