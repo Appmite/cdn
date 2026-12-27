@@ -22,3 +22,5 @@ O [ensaio do produtor](https://github.com/Appmite/RCF-transversal/blob/dev/OTIMI
 4. Em divergência suspender o anúncio da nova versão, manter os endereços anteriores, restaurar no consumidor a referência e a integridade anteriores em conjunto e repetir a verificação em origem distinta. Preservar a versão recusada como evidência interna. Retomar somente após nova prova.
 
 Não há publicação de binários neste ciclo.
+
+O [caso de rede restrita](CUSTO.md) quantifica o custo marginal dos opcionais usando blobs do produtor.
