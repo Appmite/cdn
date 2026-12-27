@@ -19,3 +19,7 @@ GitHub Pages em cdn.appmiteUI.jcem.pro é o destino planejado. Verificar URL, co
 ## A4. Matriz de promoção
 
 Um perfil só pode ser anunciado depois da conferência de origem, conteúdo recebido e retorno ao conjunto anterior. Aplicar os [contratos globais](https://github.com/Appmite/RCF-transversal/blob/dev/CONTRATOS.md) conforme a [matriz local](PROMOCAO.md).
+
+### A4.1 Superfície servida
+
+Pelo [protocolo de G5](https://github.com/Appmite/RCF-transversal/blob/dev/PROTOTIPACAO.md), o canal recebe do produtor a referência da superfície e da versão aprovada quando houver efeito visual. Uma transferência inalterada não cria um segundo protótipo. Uma troca de fonte, estilo, codificação, ordem ou grafo de dependências exige reconferir o consumidor afetado. Identificar o custo de cada perfil conforme o [ensaio de entrega seletiva](CUSTO.md).
