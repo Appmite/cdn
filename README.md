@@ -17,3 +17,7 @@ JeanCarloEM
 ## Licença
 
 [Mozilla Public License 2.0](LICENSE)
+
+## Identidade Nexo 1.0.0
+
+O [manifesto](public/nexo/1.0.0/manifest.json) identifica os arquivos gráficos de uso institucional. A geração pertence a [site](https://github.com/Appmite/site/blob/dev/tools/nexo.py). O site verifica os hashes antes da publicação em sua própria origem. Este lote não disponibiliza uma versão da biblioteca nem habilita o domínio da CDN.

@@ -1,0 +1,1070 @@
+{
+  "product": "nexo",
+  "version": "1.0.0",
+  "profile": "web",
+  "author": "JeanCarloEM",
+  "dependencies": [],
+  "license": "MPL-2.0",
+  "files": {
+    "app-1024.png": {
+      "bytes": 18564,
+      "sha256": "b68cbfecbdbada4f36416fe0299efc538b0f4ad5039dbacf35826b119896f2e2",
+      "mime": "image/png"
+    },
+    "app-180.png": {
+      "bytes": 2198,
+      "sha256": "1f7a7442346efdcbab180ad2f9ff4e9390bc3ef0933f21c81ea5139c41f107cf",
+      "mime": "image/png"
+    },
+    "app-192.png": {
+      "bytes": 2250,
+      "sha256": "f097aa50c671a3c83f4da493e02a1f50d25d655a1a1c2c62c37e12ccf558c7cb",
+      "mime": "image/png"
+    },
+    "app-512.png": {
+      "bytes": 8089,
+      "sha256": "227cd142bfdbe6559023791a107ed02d437170ce3cbf3a4be37048a37060640a",
+      "mime": "image/png"
+    },
+    "app.svg": {
+      "bytes": 466,
+      "sha256": "4975c1ff0c89f266bfe091db48a6bdfb4414ec4c3dd3637bf531a457ec2d7a1b",
+      "mime": "image/svg+xml"
+    },
+    "appmite-branca-1024.png": {
+      "bytes": 17176,
+      "sha256": "a92f101c482f95ba63707dd63144ce6b1be30c3cfaa700838e0bcc1a58e26ba1",
+      "mime": "image/png"
+    },
+    "appmite-branca-128.png": {
+      "bytes": 1659,
+      "sha256": "acaa98342598b2b14c2fcd959caba1748c5fade5ebd3c649107865605365cfc6",
+      "mime": "image/png"
+    },
+    "appmite-branca-2048.png": {
+      "bytes": 39371,
+      "sha256": "d8a9125f9c34e0a7d94d2d8921b5a3e9a4cb563d9c364f1a9e51f7f4bb7bf675",
+      "mime": "image/png"
+    },
+    "appmite-branca-256.png": {
+      "bytes": 3599,
+      "sha256": "058066b8d89a2be3a7a44b8e63a3f9370353df08f5eeff67f8eef6f1f43358be",
+      "mime": "image/png"
+    },
+    "appmite-branca-4096.png": {
+      "bytes": 94463,
+      "sha256": "d494ec2001f47c7b12836e32d7b3d195873b8e7b2bc1168cb580f2e4c585d084",
+      "mime": "image/png"
+    },
+    "appmite-branca-512.png": {
+      "bytes": 7579,
+      "sha256": "93624c7dba247ca42ded1c44bb61affd6af26cf75817abc057b149014e877de3",
+      "mime": "image/png"
+    },
+    "appmite-branca.svg": {
+      "bytes": 1591,
+      "sha256": "7fc22e94291dc51cc89b57a2ca8c4b7af7779c7bbd1d0cc2bde8bc40d2a79a87",
+      "mime": "image/svg+xml"
+    },
+    "appmite-cinza-1024.png": {
+      "bytes": 18370,
+      "sha256": "64e7769884a025584921d00a841348acb07872cb2ea88fc516855c7e838ff686",
+      "mime": "image/png"
+    },
+    "appmite-cinza-128.png": {
+      "bytes": 1917,
+      "sha256": "291c961ab8ef53112774cb808e4e12fe656f6039fdc8cde1ce18d0c474dc4f63",
+      "mime": "image/png"
+    },
+    "appmite-cinza-2048.png": {
+      "bytes": 43422,
+      "sha256": "06e8bcf7b5b4bacad82d39a1c0f8d32663673b42cc0212b61ecdfaf330791e87",
+      "mime": "image/png"
+    },
+    "appmite-cinza-256.png": {
+      "bytes": 4014,
+      "sha256": "326a5b8c3e1314059230eb2b1df8cdb616021f68a3fba9f484b17f572427a019",
+      "mime": "image/png"
+    },
+    "appmite-cinza-4096.png": {
+      "bytes": 104808,
+      "sha256": "f20fdf56dd2cb295392ab874566cf80e932ba25b9ffc7b66984bc641cb78ddea",
+      "mime": "image/png"
+    },
+    "appmite-cinza-512.png": {
+      "bytes": 8075,
+      "sha256": "93e28d1de385e8e0c96cbffad803c5ef532bacbdd0620481a70c07de6ff13a85",
+      "mime": "image/png"
+    },
+    "appmite-cinza.svg": {
+      "bytes": 1591,
+      "sha256": "ed66befbd6f586aba3eb85681015fd447f0c26c5fb7fa5ed6cf8c3d75a209384",
+      "mime": "image/svg+xml"
+    },
+    "appmite-cor-1024.png": {
+      "bytes": 19524,
+      "sha256": "aac9ab19967b3b379c07ac15b4823639c5c8faaee5455d2581d417302e11fcff",
+      "mime": "image/png"
+    },
+    "appmite-cor-128.png": {
+      "bytes": 2112,
+      "sha256": "98eb84053ee29aa965eaa5f726cf6326b1fb76968465e06c816362c2fcfc0601",
+      "mime": "image/png"
+    },
+    "appmite-cor-2048.png": {
+      "bytes": 45320,
+      "sha256": "8acdc2e5db656ba41f9cc61c51fdbec030e20cd927b2a4a306e38102b6757b06",
+      "mime": "image/png"
+    },
+    "appmite-cor-256.png": {
+      "bytes": 4294,
+      "sha256": "4648b11377cd3097f0912c5ea68d8b25686e6a40ec49f4ec7bef1fe253f0d0a1",
+      "mime": "image/png"
+    },
+    "appmite-cor-4096.png": {
+      "bytes": 107544,
+      "sha256": "8ee3c1a9d6e98ec8f190069f9cecd906f939459c2dcb1e308106577834d3e8e7",
+      "mime": "image/png"
+    },
+    "appmite-cor-512.png": {
+      "bytes": 8582,
+      "sha256": "57d14e7483154260965f0fd5295aca5df44afae008e0939a8b15784828c99ec7",
+      "mime": "image/png"
+    },
+    "appmite-cor.svg": {
+      "bytes": 1591,
+      "sha256": "19c8f5b0fde4e5bef7eb394079d3a820519b7eeb02c33f953a93b0731e0c6731",
+      "mime": "image/svg+xml"
+    },
+    "appmite-preta-1024.png": {
+      "bytes": 16122,
+      "sha256": "e35e5d5b2315b311a3ee17f1c4fe273b78c8a9a392420f82eb2a0d538de7a8d6",
+      "mime": "image/png"
+    },
+    "appmite-preta-128.png": {
+      "bytes": 1604,
+      "sha256": "26c1ec25fff9a93919c70059a27a6f3486b338d0cbfab5cdcaa3bb49d84078de",
+      "mime": "image/png"
+    },
+    "appmite-preta-2048.png": {
+      "bytes": 36834,
+      "sha256": "eb68ce0dc3cbe4779226f960d62c9b6ec47f1700e7739acf1d9c083517436dd9",
+      "mime": "image/png"
+    },
+    "appmite-preta-256.png": {
+      "bytes": 3391,
+      "sha256": "3d0d3c1e00c5f1e5f075aada87d4811daf5b4b2c26c155e48ccd0cfe61193b40",
+      "mime": "image/png"
+    },
+    "appmite-preta-4096.png": {
+      "bytes": 86595,
+      "sha256": "22a666667ce16c5e0c167d0f71543eaad5c4513cccbf06d1bb3353b7a2ddd605",
+      "mime": "image/png"
+    },
+    "appmite-preta-512.png": {
+      "bytes": 7021,
+      "sha256": "41fa16861a43307a66e750f38f5c4351cfcf5e7aaaeeac33e4a458d6db459a30",
+      "mime": "image/png"
+    },
+    "appmite-preta.svg": {
+      "bytes": 1591,
+      "sha256": "92bdc5d31a14ff8637d1207dbee0a83cd068c80fe7118152bef64a2cfd75579f",
+      "mime": "image/svg+xml"
+    },
+    "appmite-reversa-1024.png": {
+      "bytes": 17932,
+      "sha256": "5e963e0c55c9993a56b9e9b4958b7c0e7cff3477553a4af906e5ddd175311b63",
+      "mime": "image/png"
+    },
+    "appmite-reversa-128.png": {
+      "bytes": 1883,
+      "sha256": "033ad717fde6c2cb66a207e22e869fa210c2774f25942b751134d88f83c42f33",
+      "mime": "image/png"
+    },
+    "appmite-reversa-2048.png": {
+      "bytes": 41113,
+      "sha256": "7f79c972b44eb753f3fd4e4d53e8c05109a246ab97db88693e49ef0b67cd15eb",
+      "mime": "image/png"
+    },
+    "appmite-reversa-256.png": {
+      "bytes": 3994,
+      "sha256": "485f58b149fd189b4c6f75917ca94ec54a4354a2f124e1853110b81b80df920e",
+      "mime": "image/png"
+    },
+    "appmite-reversa-4096.png": {
+      "bytes": 97552,
+      "sha256": "5b9016a2c0c920080d5177c9ae108f8fe76ba855d296490ae03bd8d05ac04808",
+      "mime": "image/png"
+    },
+    "appmite-reversa-512.png": {
+      "bytes": 7939,
+      "sha256": "e37a9764d243ed8ef53f97a744d2fe2a788eaa2e6b76d394a0b5aa990e50aa57",
+      "mime": "image/png"
+    },
+    "appmite-reversa.svg": {
+      "bytes": 1591,
+      "sha256": "bf9452d23c3147a935f3217a90741fb25104a13a0c9e530fac0296bd75576e1b",
+      "mime": "image/svg+xml"
+    },
+    "appmite-vertical-branca-1024.png": {
+      "bytes": 29999,
+      "sha256": "64a6f466a61d33729f4ca7299bb2b0c5ffc433541378d35c0df2823c452822a4",
+      "mime": "image/png"
+    },
+    "appmite-vertical-branca-128.png": {
+      "bytes": 2970,
+      "sha256": "3227380c2ff47ca3faf27637a749e185eef16f566aa70c57c90faba86b6c81fa",
+      "mime": "image/png"
+    },
+    "appmite-vertical-branca-2048.png": {
+      "bytes": 72453,
+      "sha256": "d1562c55a5d1478ede4948a33702fa51b3167fcde7f607d19376dfec0012fd32",
+      "mime": "image/png"
+    },
+    "appmite-vertical-branca-256.png": {
+      "bytes": 6083,
+      "sha256": "675794a32ebfdbaf00dc5c892d4a13d11afcc46b480715d8573b94aaf986f261",
+      "mime": "image/png"
+    },
+    "appmite-vertical-branca-4096.png": {
+      "bytes": 178952,
+      "sha256": "23c8df3e41e8c4f1b913990506ffa3ee1369f6d35f92013d521dced41beb2630",
+      "mime": "image/png"
+    },
+    "appmite-vertical-branca-512.png": {
+      "bytes": 13482,
+      "sha256": "8feadd8da3b7a2cc950a60fda23c58e084a97e481fa6bff1eb557e99717cab9b",
+      "mime": "image/png"
+    },
+    "appmite-vertical-branca.svg": {
+      "bytes": 1628,
+      "sha256": "494d6ec4b6b446038baf05c2fb06b8a7c1df8927d47c92d40c529d484b50d7bd",
+      "mime": "image/svg+xml"
+    },
+    "appmite-vertical-cinza-1024.png": {
+      "bytes": 32966,
+      "sha256": "0d6367ef49dc194e373c76fa826ab24254b67738d0bcac52f939344bf9e02de3",
+      "mime": "image/png"
+    },
+    "appmite-vertical-cinza-128.png": {
+      "bytes": 3177,
+      "sha256": "df7bf26736202ead476936a2a74c225c3eceeb39fcaae7deac6b10bab48a2afd",
+      "mime": "image/png"
+    },
+    "appmite-vertical-cinza-2048.png": {
+      "bytes": 79338,
+      "sha256": "72c8ac4bdd966617c6568b844a3e5dbb1f4e0f2dcb7fbffd21e2d9743126b228",
+      "mime": "image/png"
+    },
+    "appmite-vertical-cinza-256.png": {
+      "bytes": 6094,
+      "sha256": "55b54c30975150265b74c27e8878e75d57e1ac7874f8c1052ea179f7c6dbd105",
+      "mime": "image/png"
+    },
+    "appmite-vertical-cinza-4096.png": {
+      "bytes": 196783,
+      "sha256": "72f0ff4402e287abf9461330fe9eda9ef50afab994d185215e285526452dbf36",
+      "mime": "image/png"
+    },
+    "appmite-vertical-cinza-512.png": {
+      "bytes": 13884,
+      "sha256": "d2de8bc5a8573e68d050e943928c640eadc3067073901ea0e06a46faeef10f6c",
+      "mime": "image/png"
+    },
+    "appmite-vertical-cinza.svg": {
+      "bytes": 1628,
+      "sha256": "3c07991e3a79eee9ffea6ba92153964753596ec8cdc99b60e756e40643b0fcfe",
+      "mime": "image/svg+xml"
+    },
+    "appmite-vertical-cor-1024.png": {
+      "bytes": 34349,
+      "sha256": "9df7af62b6c114c86ec1bc897c099fbd4a252410d697f0087bc093c74857a159",
+      "mime": "image/png"
+    },
+    "appmite-vertical-cor-128.png": {
+      "bytes": 3491,
+      "sha256": "119a9cc5048917314cf193c8d832003e8d3147463bc9d3ce8fe13813e69bebc0",
+      "mime": "image/png"
+    },
+    "appmite-vertical-cor-2048.png": {
+      "bytes": 80846,
+      "sha256": "e796a96ec605af4eb32f19d7d09f2a45b7d9752b01afccb71c6a75a318333ee8",
+      "mime": "image/png"
+    },
+    "appmite-vertical-cor-256.png": {
+      "bytes": 6481,
+      "sha256": "523fc41e5733698139404ea91695fefb9e889b0553249e3360ffc5d9d947f82a",
+      "mime": "image/png"
+    },
+    "appmite-vertical-cor-4096.png": {
+      "bytes": 198722,
+      "sha256": "f569bb15130cf628bf45f15aca22f62a276abd0c8db93d1161472066e3337fae",
+      "mime": "image/png"
+    },
+    "appmite-vertical-cor-512.png": {
+      "bytes": 14595,
+      "sha256": "1be029433d87828b6b418dd469c3ab0b3a55b349d70b96bd86320077bd8ad79d",
+      "mime": "image/png"
+    },
+    "appmite-vertical-cor.svg": {
+      "bytes": 1628,
+      "sha256": "dadc479ff40a4609a9e533effa3d8257af229b167a414744edcced5a08606b4e",
+      "mime": "image/svg+xml"
+    },
+    "appmite-vertical-preta-1024.png": {
+      "bytes": 28244,
+      "sha256": "b8a08626727ef9399cc4cda3783f3e686b4d1f482fe8dd91a28af350c206ae78",
+      "mime": "image/png"
+    },
+    "appmite-vertical-preta-128.png": {
+      "bytes": 2798,
+      "sha256": "81eecf145e595746003eac00d243f926b65c5dfa61d5da1d608da34c79cf3c91",
+      "mime": "image/png"
+    },
+    "appmite-vertical-preta-2048.png": {
+      "bytes": 68145,
+      "sha256": "de49ea1b03da794b8ef274e5f61af36604d6ec8f19d7a379959d24d900760c90",
+      "mime": "image/png"
+    },
+    "appmite-vertical-preta-256.png": {
+      "bytes": 5446,
+      "sha256": "e0cca9ad1f0829a35cd200b2f23ce442202709228086648383c55a491d39af82",
+      "mime": "image/png"
+    },
+    "appmite-vertical-preta-4096.png": {
+      "bytes": 163588,
+      "sha256": "ee3931daa422133a645c8ffeb0544670e816966c95f74fccf619f1603f1dc549",
+      "mime": "image/png"
+    },
+    "appmite-vertical-preta-512.png": {
+      "bytes": 12767,
+      "sha256": "9183f82f67a15e8ec4b98acf56e37c07c78f11ec349ac1030aee25fd1a4afa13",
+      "mime": "image/png"
+    },
+    "appmite-vertical-preta.svg": {
+      "bytes": 1628,
+      "sha256": "95533af967bf7e63e56282fb5ef64f3377c2ae670c60ba1bd748eac2c3c21c0a",
+      "mime": "image/svg+xml"
+    },
+    "appmite-vertical-reversa-1024.png": {
+      "bytes": 31498,
+      "sha256": "7644060aacce3051cdc328496d28c6bd47b6b1021a63f832c8c34b631299d18d",
+      "mime": "image/png"
+    },
+    "appmite-vertical-reversa-128.png": {
+      "bytes": 3205,
+      "sha256": "8a43288f0db404f8a8ddd4f54e0a0d8861ded8990955f70f1b96e9704753db3d",
+      "mime": "image/png"
+    },
+    "appmite-vertical-reversa-2048.png": {
+      "bytes": 75530,
+      "sha256": "716f1a4802e41529c5ddb96a492c041c3d66844b4a95a47f43010baac946eedd",
+      "mime": "image/png"
+    },
+    "appmite-vertical-reversa-256.png": {
+      "bytes": 6035,
+      "sha256": "acacd5a673363d7b62ff717a04e9cb6e20848c9a233647238752ce96cab8c6a8",
+      "mime": "image/png"
+    },
+    "appmite-vertical-reversa-4096.png": {
+      "bytes": 186052,
+      "sha256": "5f1455d5c820ffca5636e3888a81b0fe197d3624bb1256ddeb9e370000984bab",
+      "mime": "image/png"
+    },
+    "appmite-vertical-reversa-512.png": {
+      "bytes": 13581,
+      "sha256": "21968a8477041e2381f194d5135b179b2567445dd1f6f71038c6ed404edf9733",
+      "mime": "image/png"
+    },
+    "appmite-vertical-reversa.svg": {
+      "bytes": 1628,
+      "sha256": "58c0411e113cc9bf8b3bb9d68bb14420d390b29d6139828933c80c91e8cc0936",
+      "mime": "image/svg+xml"
+    },
+    "appmiteui-branca-1024.png": {
+      "bytes": 15212,
+      "sha256": "97ed15eb2343248badd071c43202f9cca6eae77b0944d99cb44c00ed3450e94b",
+      "mime": "image/png"
+    },
+    "appmiteui-branca-128.png": {
+      "bytes": 1557,
+      "sha256": "160a460a03772332c964aa4830e667e8943f24b41b7924ef2305ee748efaf319",
+      "mime": "image/png"
+    },
+    "appmiteui-branca-2048.png": {
+      "bytes": 37443,
+      "sha256": "f781d14b53967897f5c97cee1ea73a85720aaa670cde412d4764c95a1fd4fe2f",
+      "mime": "image/png"
+    },
+    "appmiteui-branca-256.png": {
+      "bytes": 3233,
+      "sha256": "6e8ad58ea5fd6296d2bb48f958c2f51f04c584cd00d59eb5d137f881628456d6",
+      "mime": "image/png"
+    },
+    "appmiteui-branca-4096.png": {
+      "bytes": 90609,
+      "sha256": "54fc069944d498850e6310ccee5ede787d703629f9db82df3c67a03bdcfa72e0",
+      "mime": "image/png"
+    },
+    "appmiteui-branca-512.png": {
+      "bytes": 7045,
+      "sha256": "773851a6567d4eaf27f4cdb8645ddd1a95395fedd1446d48d2ab7c56983272b9",
+      "mime": "image/png"
+    },
+    "appmiteui-branca.svg": {
+      "bytes": 1823,
+      "sha256": "f7525fb98b13440b778219e93e8e3efd4330dcf2789d447e7484fcc6be482db9",
+      "mime": "image/svg+xml"
+    },
+    "appmiteui-cinza-1024.png": {
+      "bytes": 16023,
+      "sha256": "ca6767db7c3c6a2c605a5a84f687608be197c1f509bdd23597cc8ef6c1e68460",
+      "mime": "image/png"
+    },
+    "appmiteui-cinza-128.png": {
+      "bytes": 1781,
+      "sha256": "cef83faa532c63d6262645041acbbdefd72fa278c746e53f0a461f8c07a1eebe",
+      "mime": "image/png"
+    },
+    "appmiteui-cinza-2048.png": {
+      "bytes": 39626,
+      "sha256": "fd416525e4f6e22577a99547d3f0b3f994b7773efa9b96fe4474aee60623e790",
+      "mime": "image/png"
+    },
+    "appmiteui-cinza-256.png": {
+      "bytes": 3548,
+      "sha256": "a1794a9bab074702c10f2675cd9acfaf08737a32f8de1f41ef519ead0e5ad580",
+      "mime": "image/png"
+    },
+    "appmiteui-cinza-4096.png": {
+      "bytes": 99856,
+      "sha256": "f7a3cd26ee6efe3bda48ec483770a02a42391881c1717d898cfeabee07a00fb4",
+      "mime": "image/png"
+    },
+    "appmiteui-cinza-512.png": {
+      "bytes": 7669,
+      "sha256": "960dbe7200a846bb28ad33c66f981087c270107d99dfbadab34cfee892099f1c",
+      "mime": "image/png"
+    },
+    "appmiteui-cinza.svg": {
+      "bytes": 1823,
+      "sha256": "11b979d52d875863da5402e570ee2ac1d9c24b66f611d651caacec3a670cdf1f",
+      "mime": "image/svg+xml"
+    },
+    "appmiteui-cor-1024.png": {
+      "bytes": 16918,
+      "sha256": "44d8d5d88be0052a498f4db450faefb10af2cfb29127c75f2992736294939d2c",
+      "mime": "image/png"
+    },
+    "appmiteui-cor-128.png": {
+      "bytes": 1991,
+      "sha256": "084a7548dab11abf64bc1e349667db0cd1940cc4a68befcf9556028375b2f69f",
+      "mime": "image/png"
+    },
+    "appmiteui-cor-2048.png": {
+      "bytes": 41324,
+      "sha256": "dc09e2cf077a4b4836e9957c044dfed26fbbfbac4fd088a32b838868ddadd9cc",
+      "mime": "image/png"
+    },
+    "appmiteui-cor-256.png": {
+      "bytes": 3863,
+      "sha256": "286553eb427d5f49ece34799dce0c1cb38009010ef1d19444639970d624f11aa",
+      "mime": "image/png"
+    },
+    "appmiteui-cor-4096.png": {
+      "bytes": 102334,
+      "sha256": "f22577ad7687208d730a749a70b5debc2f3ccc8bb6698995536b173a353f3b19",
+      "mime": "image/png"
+    },
+    "appmiteui-cor-512.png": {
+      "bytes": 8119,
+      "sha256": "24fccdc2ecce253b35a8a8979531ab31a94a2ef38fdeea5fe58a13bb2b5d403b",
+      "mime": "image/png"
+    },
+    "appmiteui-cor.svg": {
+      "bytes": 1823,
+      "sha256": "6ff8d8c5a685e4ac24ad0638fd614508589af50aea72dfb6ef3dd965a9640aff",
+      "mime": "image/svg+xml"
+    },
+    "appmiteui-preta-1024.png": {
+      "bytes": 14024,
+      "sha256": "46c76c281641b82dd643d61a762d5ccf61001db0c74cf43e6d363ddfc3d6cbc5",
+      "mime": "image/png"
+    },
+    "appmiteui-preta-128.png": {
+      "bytes": 1507,
+      "sha256": "4482022711d34ccf4de1fa4a8280e37ed176a7efa7811301c16c8ed5ba25f74c",
+      "mime": "image/png"
+    },
+    "appmiteui-preta-2048.png": {
+      "bytes": 34861,
+      "sha256": "70ac962b392aceec9c7b33024275e27d452cc9099da0b20d18598728a1ea804a",
+      "mime": "image/png"
+    },
+    "appmiteui-preta-256.png": {
+      "bytes": 3033,
+      "sha256": "b0ef8230a864ba9584130a7c7e1c7f6c1ad8cd2d1ea346145b77e19e7f011350",
+      "mime": "image/png"
+    },
+    "appmiteui-preta-4096.png": {
+      "bytes": 82957,
+      "sha256": "fb57ba57d9546b25d154aacc4d7f22aa8d280681933b078eacbc2b28e44e9021",
+      "mime": "image/png"
+    },
+    "appmiteui-preta-512.png": {
+      "bytes": 6480,
+      "sha256": "6d9a9e20e88d07f515cd3e90105f9aeed811a74f12d010473066b923ce752e8b",
+      "mime": "image/png"
+    },
+    "appmiteui-preta.svg": {
+      "bytes": 1823,
+      "sha256": "62b6114f3f7abcaf6ec4be267497ee1f720af18bfff4314645e56a90cdba6472",
+      "mime": "image/svg+xml"
+    },
+    "appmiteui-reversa-1024.png": {
+      "bytes": 15521,
+      "sha256": "62769d64291dcf0ddb67ace25a0ad3a79e84f278615a5600bb1ae28608a76499",
+      "mime": "image/png"
+    },
+    "appmiteui-reversa-128.png": {
+      "bytes": 1732,
+      "sha256": "9cf01b6ea15935c7ba17f35450e167a2e33f539bbbc66b393509ae1532c887f9",
+      "mime": "image/png"
+    },
+    "appmiteui-reversa-2048.png": {
+      "bytes": 37658,
+      "sha256": "098bf98ef6d1adaf4736e8e75064d2e4e85728c1b8cf323d1882b908408e2f58",
+      "mime": "image/png"
+    },
+    "appmiteui-reversa-256.png": {
+      "bytes": 3529,
+      "sha256": "20c165834ee7f5a36861320faca2ac06bab66e07fc75344c4f148599da290573",
+      "mime": "image/png"
+    },
+    "appmiteui-reversa-4096.png": {
+      "bytes": 93500,
+      "sha256": "6f94566e922f1535c9527d229922cf47f0cdb98395ed2f3cb435c170260792a8",
+      "mime": "image/png"
+    },
+    "appmiteui-reversa-512.png": {
+      "bytes": 7586,
+      "sha256": "9eabddd91f9c44988e958f91aadbbde61102599909a428ceb527dd6971eb8089",
+      "mime": "image/png"
+    },
+    "appmiteui-reversa.svg": {
+      "bytes": 1823,
+      "sha256": "793a3c7d731071b2291f2e914ca0f3cd9f5d1f2f0c5c8ec8391a5884cbcbb6fc",
+      "mime": "image/svg+xml"
+    },
+    "appmiteui-vertical-branca-1024.png": {
+      "bytes": 26682,
+      "sha256": "8bb68396f5e3f334f5f1da068ff576172b3f28c5d3492d3cb3b2661e15b33ab4",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-branca-128.png": {
+      "bytes": 2590,
+      "sha256": "0da98373e28731b9556a4b61acf57f5e1fd833897d5534b6686a39dce7ec1b21",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-branca-2048.png": {
+      "bytes": 62958,
+      "sha256": "b63cb2b7c147f02029c875778637fa7bf69744b4341fa994ae9f815fc8701697",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-branca-256.png": {
+      "bytes": 5262,
+      "sha256": "51fe7c85ca9e76a025c47f579c116aac84db813e068590e470be3de1e247fe25",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-branca-4096.png": {
+      "bytes": 158334,
+      "sha256": "1f7c47c0d50b3f24ef7adcbb99be90cf78c140ce91289f208c63bdc80bb3cd7d",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-branca-512.png": {
+      "bytes": 11289,
+      "sha256": "6bbdcf7fd63a8adf5fb110a5b104076d5b3d683cba8bcee547230a1068bebd02",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-branca.svg": {
+      "bytes": 1861,
+      "sha256": "5dcfb19e98fee07e220ff43e1e2062f3ac95d06fa94751874cc6691edeb9301b",
+      "mime": "image/svg+xml"
+    },
+    "appmiteui-vertical-cinza-1024.png": {
+      "bytes": 28597,
+      "sha256": "64a239b9ed791a01e67e53aca338bbf838fbb01701264bc590c9b16fe7506b1f",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-cinza-128.png": {
+      "bytes": 2862,
+      "sha256": "63f072cb35b562bcdbc5b5cd072fb6d43c7b3031520c9a0f2fd80020d1bd5f01",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-cinza-2048.png": {
+      "bytes": 68258,
+      "sha256": "b2df204b26bfa8e56a0d5d19bf3374295038badebd1089e9ad13c8fb051ca08d",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-cinza-256.png": {
+      "bytes": 5527,
+      "sha256": "f89643b20e876533480e31d9c31d346d29a4f25e0a5ac60c3b139454cfc81c5d",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-cinza-4096.png": {
+      "bytes": 173630,
+      "sha256": "eb079fd0099d96b8b89b0d425f06f1cb754d288c3750c3e442ce12ab9443d4e7",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-cinza-512.png": {
+      "bytes": 11853,
+      "sha256": "550b623feb38d5c6803539fea0d81b765bf0b0da2d7b0ac964fae29fe8f2d166",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-cinza.svg": {
+      "bytes": 1861,
+      "sha256": "670d513b8d6d1efc0b85add8fcb7d76b6f5e66ce15269e92b41cc4ee4db99ced",
+      "mime": "image/svg+xml"
+    },
+    "appmiteui-vertical-cor-1024.png": {
+      "bytes": 30012,
+      "sha256": "ad13f11702f643c16eb83e0c7d46d333af6c03b5602e882a5475cbaed12a135b",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-cor-128.png": {
+      "bytes": 3172,
+      "sha256": "a1eb2508d03293890756dca2435b6f87c7ee05365cfeedad1c9ef8f577480615",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-cor-2048.png": {
+      "bytes": 69119,
+      "sha256": "5555c838ac086ee39da605dc4049fc880753d61775092577909266839de9424e",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-cor-256.png": {
+      "bytes": 5905,
+      "sha256": "a140fc31558e9176ea3c1e9cb1de04f90c0a856bb3b6a79773933708bd397587",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-cor-4096.png": {
+      "bytes": 176719,
+      "sha256": "a6ead409bf7f1162b6aafbfa15975f38fd77972af477c6efd9473ba5c05ee4a5",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-cor-512.png": {
+      "bytes": 12534,
+      "sha256": "2eeb1f2693acf37e32c0d24e2050bf90c37d9402c48af7b0e61d4a92ad7fe430",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-cor.svg": {
+      "bytes": 1861,
+      "sha256": "f9c7cf8cec576f303743825bb3f8db693c2857894012a0eba2ed6bfb6fc8ccf9",
+      "mime": "image/svg+xml"
+    },
+    "appmiteui-vertical-preta-1024.png": {
+      "bytes": 25017,
+      "sha256": "7761dc6e2473b029386f81bf8e921759ef5bb4c81f18c9083a58b18ff84f016a",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-preta-128.png": {
+      "bytes": 2486,
+      "sha256": "b5a521797d7a432446673bdb046ab4297cd1d50fdfbcb5f223915fdff3c4f1c1",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-preta-2048.png": {
+      "bytes": 58927,
+      "sha256": "07affe5e1428446f8ccc5ee298c57dbe947f0dd7289bf2873ed7ab50442c0337",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-preta-256.png": {
+      "bytes": 4832,
+      "sha256": "d911c4d0fdf0c602b84a90b4b49d66387ba2bee89b83c15ddf5271d6feeab4f2",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-preta-4096.png": {
+      "bytes": 144544,
+      "sha256": "460063a06e19a32236c263c416aa1d0d934f15a532b8de867c28674a9d48b133",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-preta-512.png": {
+      "bytes": 10584,
+      "sha256": "ffc109bd19e4677b6f768bbc794dd02e3acdd6a889ce77487759982f29a41072",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-preta.svg": {
+      "bytes": 1861,
+      "sha256": "5df67959b47e3db9bffb32977d90489b04347fd44facabc8e062cd3d9efe4289",
+      "mime": "image/svg+xml"
+    },
+    "appmiteui-vertical-reversa-1024.png": {
+      "bytes": 27978,
+      "sha256": "fea381033948eb81c477dcf87d0c85adbe5bc504ccc4a2da3c8a8718e72c50f3",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-reversa-128.png": {
+      "bytes": 2858,
+      "sha256": "ee67f80af9b30843bab1e1cc165d9285261e5c525e3ca208377e2a66a5c2c7aa",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-reversa-2048.png": {
+      "bytes": 64916,
+      "sha256": "d892dbddd8f6edf21dbf70c4537b6e1b329e47d8db1bc9363e4260400b6ab924",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-reversa-256.png": {
+      "bytes": 5462,
+      "sha256": "7d5eaf06fe1e0d30d6c7ac529db90fd5ba47a35aec878abada20f7943d109ff7",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-reversa-4096.png": {
+      "bytes": 163837,
+      "sha256": "7805b3fadf79035dfec98caf5e57172c6732d3f41a65ccb42db3751b2eb524f9",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-reversa-512.png": {
+      "bytes": 11680,
+      "sha256": "0fc916076bd1dd91f0cb6c79ff01237d31fc434b609a177819fb720551eba8c3",
+      "mime": "image/png"
+    },
+    "appmiteui-vertical-reversa.svg": {
+      "bytes": 1861,
+      "sha256": "66e7582996156501a4faa27705984904b475e2b5dca6680d6212f7b96e2cbbf8",
+      "mime": "image/svg+xml"
+    },
+    "favicon-16.png": {
+      "bytes": 395,
+      "sha256": "03d4b66e7b9fee7dbf9764eed673f53f0c13d32eaa4927ed15d70a038c1a7826",
+      "mime": "image/png"
+    },
+    "favicon-32.png": {
+      "bytes": 698,
+      "sha256": "bf27d609f5d02264fbe4a10cf1dc64bc35c2592f22546fadb1db2788124b17d4",
+      "mime": "image/png"
+    },
+    "favicon-48.png": {
+      "bytes": 872,
+      "sha256": "5ef9cb859ad0392564cb6d89292419cb88853c5a6ea345d56ef4da25bd70ba52",
+      "mime": "image/png"
+    },
+    "favicon.svg": {
+      "bytes": 459,
+      "sha256": "8a1ad41ed9848a8f90c6545536db2d71847236e80b88259fe9f58586df338bd6",
+      "mime": "image/svg+xml"
+    },
+    "nexo-branca-1024.png": {
+      "bytes": 24291,
+      "sha256": "76961c7523f978fb96fc824f4463d0c2eb80600a478b6fae1194876209267c37",
+      "mime": "image/png"
+    },
+    "nexo-branca-128.png": {
+      "bytes": 2047,
+      "sha256": "966e6a4f56459a4bb767465d7c73526091f057e3bf6efd343fd90c009e0465be",
+      "mime": "image/png"
+    },
+    "nexo-branca-16.png": {
+      "bytes": 303,
+      "sha256": "67d8aafda2587c43d0d57f62f990a232fe817c62fb5da8e877e14e026589fef4",
+      "mime": "image/png"
+    },
+    "nexo-branca-2048.png": {
+      "bytes": 57048,
+      "sha256": "74c33beecc15d47d1f4494e181026b2e281a0fd80ea814b6afd11257235773b7",
+      "mime": "image/png"
+    },
+    "nexo-branca-24.png": {
+      "bytes": 457,
+      "sha256": "590e18650e9ee58a0b6bc380f337e9198481c1d53419f6d13f32d3efd25648ac",
+      "mime": "image/png"
+    },
+    "nexo-branca-256.png": {
+      "bytes": 4243,
+      "sha256": "afdb865f4a199ce75850fe616e2a36ab8b2dcfc1c35c2c4b3e0acf5cdefd468e",
+      "mime": "image/png"
+    },
+    "nexo-branca-32.png": {
+      "bytes": 506,
+      "sha256": "0b7e40ea810fdef62745da4ea8c7b83c4191a4ffeb1c0db928a9b8ba72a9a670",
+      "mime": "image/png"
+    },
+    "nexo-branca-4096.png": {
+      "bytes": 149020,
+      "sha256": "e8b74468419b714c7b4674a8fede93a8ceaba644dfe5e5ba9f6c2ecdcc5fa767",
+      "mime": "image/png"
+    },
+    "nexo-branca-48.png": {
+      "bytes": 676,
+      "sha256": "637a928b47210c4d7166c1b9d39bc2a150c90cb49ca014e09f8511a1f03d42aa",
+      "mime": "image/png"
+    },
+    "nexo-branca-512.png": {
+      "bytes": 8818,
+      "sha256": "6a2b910eb8d1e1cde47a8cf079e169c5c067d14aaae0e84b0e3f5f5024b35a94",
+      "mime": "image/png"
+    },
+    "nexo-branca-64.png": {
+      "bytes": 959,
+      "sha256": "9aac68963ec4252187a99b70517b04108cf4a1850e4328a93e13aca8724a19f0",
+      "mime": "image/png"
+    },
+    "nexo-branca.svg": {
+      "bytes": 367,
+      "sha256": "4ba3db7e6701a387fefaa5ae3fb3d10903a945c40b903366df3b2301ea16a725",
+      "mime": "image/svg+xml"
+    },
+    "nexo-cinza-1024.png": {
+      "bytes": 26397,
+      "sha256": "3750cfe82103af2527627530cf2525118e8e1f9c535c86eb29b7c4ddf7829bce",
+      "mime": "image/png"
+    },
+    "nexo-cinza-128.png": {
+      "bytes": 2092,
+      "sha256": "57c81604981390700c8bf37a9441eaac575e7bdd1addc00cb4a73a0a9fd49e6f",
+      "mime": "image/png"
+    },
+    "nexo-cinza-16.png": {
+      "bytes": 345,
+      "sha256": "44bfc7ad9be98d78851b95d0913971956573af1bf83198cced4a134cac8c5362",
+      "mime": "image/png"
+    },
+    "nexo-cinza-2048.png": {
+      "bytes": 61651,
+      "sha256": "9277f05cf7141af914b121d816d68c6932bcd13fe50a52d812525fc714c6db7f",
+      "mime": "image/png"
+    },
+    "nexo-cinza-24.png": {
+      "bytes": 527,
+      "sha256": "61b33c0baefea624cfd8511c6facb1952afa064a4425d3f8838172f3a779723a",
+      "mime": "image/png"
+    },
+    "nexo-cinza-256.png": {
+      "bytes": 4111,
+      "sha256": "fb65b450a2cd67feec7c670e5e3305e3402340f6b21f79a4a0bce5b2dfa31297",
+      "mime": "image/png"
+    },
+    "nexo-cinza-32.png": {
+      "bytes": 611,
+      "sha256": "31d3bf438714c9d05d088f3cae90b9790be7706928478477e2ca43382e9c9036",
+      "mime": "image/png"
+    },
+    "nexo-cinza-4096.png": {
+      "bytes": 162706,
+      "sha256": "ce6442111d734959f86630ec9b5e27f9d05efb3e66ac07219c727792e23a67a0",
+      "mime": "image/png"
+    },
+    "nexo-cinza-48.png": {
+      "bytes": 750,
+      "sha256": "1880dd311347da9fff5cac9c3aeafd70b732d20657ddeef8679450846c8f829c",
+      "mime": "image/png"
+    },
+    "nexo-cinza-512.png": {
+      "bytes": 9797,
+      "sha256": "d4594dd79c84a88f1fc0a83f6c39c4dc5cfaf74a6d5ab79c236b7ca8413ba904",
+      "mime": "image/png"
+    },
+    "nexo-cinza-64.png": {
+      "bytes": 1019,
+      "sha256": "22c24fc6d992ce8e5e96e97c7a8c6949cb095c7dbc89c434af1802f1febe30b4",
+      "mime": "image/png"
+    },
+    "nexo-cinza.svg": {
+      "bytes": 367,
+      "sha256": "1b00c1e015236261e273b0f8ab5b57772a5cc5a3e4b6fe0413693a311337fc1e",
+      "mime": "image/svg+xml"
+    },
+    "nexo-cor-1024.png": {
+      "bytes": 26643,
+      "sha256": "feeb62f454f72bba34c31d2e1505f8f3f5c9d0c1c5af5a244de47513eae163a3",
+      "mime": "image/png"
+    },
+    "nexo-cor-128.png": {
+      "bytes": 2267,
+      "sha256": "67813829ad089099096dc289c0c4083e1556f2c1f66a0a65a9cde257395fdeab",
+      "mime": "image/png"
+    },
+    "nexo-cor-16.png": {
+      "bytes": 379,
+      "sha256": "ba8fc77bf04b9c62fb63bdb45a283f7d307f7d68d58472cdfffd080036b6ab59",
+      "mime": "image/png"
+    },
+    "nexo-cor-2048.png": {
+      "bytes": 62256,
+      "sha256": "2501147e5ceb58667e4a6ad62eb103ea79157f7df15660c9b16b4ab3e98d016f",
+      "mime": "image/png"
+    },
+    "nexo-cor-24.png": {
+      "bytes": 574,
+      "sha256": "2a350791ec9c3e45795c5fe0cd923248b919a07db28166c37d524af47cc30176",
+      "mime": "image/png"
+    },
+    "nexo-cor-256.png": {
+      "bytes": 4352,
+      "sha256": "e5544cf810bbcbc3a3773e093a6e9e055c20658867aa948ba093477d914e68aa",
+      "mime": "image/png"
+    },
+    "nexo-cor-32.png": {
+      "bytes": 673,
+      "sha256": "6f396fb5c7c3fad4ab650c7d59965387bafc10b2c53e386e6dfc263476387254",
+      "mime": "image/png"
+    },
+    "nexo-cor-4096.png": {
+      "bytes": 164546,
+      "sha256": "18094ee42fbf5c02e283587389a324cec8f9d4727609b6bb5d8ef1eb366f39f0",
+      "mime": "image/png"
+    },
+    "nexo-cor-48.png": {
+      "bytes": 829,
+      "sha256": "dad090b3014d490a8a81ac25d2fc1f4f3dcd69841082cd0ec08ac407d6ced3c4",
+      "mime": "image/png"
+    },
+    "nexo-cor-512.png": {
+      "bytes": 10040,
+      "sha256": "995093942c86c0747691108bf67914516a626c4b21eda8ebf410a805299f181f",
+      "mime": "image/png"
+    },
+    "nexo-cor-64.png": {
+      "bytes": 1110,
+      "sha256": "70ea001ebfb17a6145d6d55a764ac4a9f7dd0aee5c751b6e5b7e078796b220c1",
+      "mime": "image/png"
+    },
+    "nexo-cor.svg": {
+      "bytes": 367,
+      "sha256": "fda161ed57224fceb0510898f6b1c027abae8769646c72201d298ab0bb684731",
+      "mime": "image/svg+xml"
+    },
+    "nexo-preta-1024.png": {
+      "bytes": 22628,
+      "sha256": "1f2487f394d196e30b43d5ada79464e296091b184a455cd9156d2ce0add1a5b1",
+      "mime": "image/png"
+    },
+    "nexo-preta-128.png": {
+      "bytes": 1878,
+      "sha256": "f0c54cb372c8a898d73b1bee3125978ee71f1dd4021b89be5b4bc8e584ba87b0",
+      "mime": "image/png"
+    },
+    "nexo-preta-16.png": {
+      "bytes": 287,
+      "sha256": "449c9be7107934392bbf90dd23eb702815b782cade5965f673f1fc4b3c06a4f4",
+      "mime": "image/png"
+    },
+    "nexo-preta-2048.png": {
+      "bytes": 54731,
+      "sha256": "79ab0bff47f0e13b6f6cfaa7b7ec8d999a27b5f921c9cba738a79061e0bc968c",
+      "mime": "image/png"
+    },
+    "nexo-preta-24.png": {
+      "bytes": 435,
+      "sha256": "6fd04223bfc13d6c991f76be1309da2bb549cea21c3abe3f14d935ec42fc444d",
+      "mime": "image/png"
+    },
+    "nexo-preta-256.png": {
+      "bytes": 4012,
+      "sha256": "cb5c398a366125cf7ab1937b04a51ddc1f5f86c466b137fec58187a7c95bf678",
+      "mime": "image/png"
+    },
+    "nexo-preta-32.png": {
+      "bytes": 484,
+      "sha256": "37c61ac49b0883eb7cc26e6c046c8bb7b2fded0f8004b1998a83d951839365e1",
+      "mime": "image/png"
+    },
+    "nexo-preta-4096.png": {
+      "bytes": 145608,
+      "sha256": "0537685c36eca9c4017081ac1a0f8e0d8fc0e34a4d4e003687e426191859c569",
+      "mime": "image/png"
+    },
+    "nexo-preta-48.png": {
+      "bytes": 632,
+      "sha256": "b8e554603c83286ecb27c221f2b98a69bfd1eab1f62bfde732e1185b00f92d23",
+      "mime": "image/png"
+    },
+    "nexo-preta-512.png": {
+      "bytes": 8530,
+      "sha256": "9bc77090a4373e29e7cd33a61b082b5bef46b6af436d16893b0a6dcda210f310",
+      "mime": "image/png"
+    },
+    "nexo-preta-64.png": {
+      "bytes": 896,
+      "sha256": "9d1e4865e2ba4e37c8355d48d03203321f2e925cf2a70645a226768b2c2b840b",
+      "mime": "image/png"
+    },
+    "nexo-preta.svg": {
+      "bytes": 367,
+      "sha256": "db845ef39ff676bb049e0606baccfa1d35729ee21923edba6e3b1887806ae734",
+      "mime": "image/svg+xml"
+    },
+    "nexo-reversa-1024.png": {
+      "bytes": 26424,
+      "sha256": "f0443c6386dc94f48899f061ba0abef5d6a3fefc12bdd05c410678a4fdeb3dbf",
+      "mime": "image/png"
+    },
+    "nexo-reversa-128.png": {
+      "bytes": 2248,
+      "sha256": "f7ccefa610869724802330f84a89be2f07558e848bcf7792f14d1ddff19587ca",
+      "mime": "image/png"
+    },
+    "nexo-reversa-16.png": {
+      "bytes": 382,
+      "sha256": "2b56ba9d57cb36a5e6f90faf2123e81abba807bfde6339abdcaa1725a0cf5965",
+      "mime": "image/png"
+    },
+    "nexo-reversa-2048.png": {
+      "bytes": 62238,
+      "sha256": "0240b30d1fdf7bba852a411ef39db90cecb3b57284ab051944a26e3171949d28",
+      "mime": "image/png"
+    },
+    "nexo-reversa-24.png": {
+      "bytes": 578,
+      "sha256": "db34cc78d9de15765b876f45f4ab5581b8c8c9abe2b4cd38a70c6946669df507",
+      "mime": "image/png"
+    },
+    "nexo-reversa-256.png": {
+      "bytes": 4260,
+      "sha256": "f376cde193aac72a811cde4f4e0e775dfa08d65d4860de3efdf124ee373a3693",
+      "mime": "image/png"
+    },
+    "nexo-reversa-32.png": {
+      "bytes": 654,
+      "sha256": "ce853ec9be2a41d9653541062f76b57d18ce631f8adaeff858ca2b6318506313",
+      "mime": "image/png"
+    },
+    "nexo-reversa-4096.png": {
+      "bytes": 163116,
+      "sha256": "86699a7db1a33a0f80e6ef540eb2368d7d0a20b64f27f29346a42a26c19d26ff",
+      "mime": "image/png"
+    },
+    "nexo-reversa-48.png": {
+      "bytes": 834,
+      "sha256": "20ca97ac2e5a4e59e6224368ee8fe91c6773d984b21068422badf0305c9976f5",
+      "mime": "image/png"
+    },
+    "nexo-reversa-512.png": {
+      "bytes": 9892,
+      "sha256": "163675610047971a2738e04216a8e578f25bb4cae033f854314f93c33d51083e",
+      "mime": "image/png"
+    },
+    "nexo-reversa-64.png": {
+      "bytes": 1093,
+      "sha256": "3ab1b54ceac6e6057fb273ed2ecbb3312036d435c765ef1ed9cce3682259a5e6",
+      "mime": "image/png"
+    },
+    "nexo-reversa.svg": {
+      "bytes": 367,
+      "sha256": "15e43fd65786ee6b72c60b6f8ef5ca38e4b3f9d46809183d2a768a8a6405d289",
+      "mime": "image/svg+xml"
+    },
+    "social-1200.png": {
+      "bytes": 17710,
+      "sha256": "f2edd860549cc0c5ed0f5c1a07c49c00eaf252f425f2e141c4760fd2e1945fa3",
+      "mime": "image/png"
+    },
+    "social-2400.png": {
+      "bytes": 42537,
+      "sha256": "33a304f263aefc96017b897fe11ca29d73759b0c1939e813b5a3a14ae0cc9e48",
+      "mime": "image/png"
+    },
+    "social.svg": {
+      "bytes": 1686,
+      "sha256": "70bd754fd2f5254e696ae2dc82ba7dc142d54389e830ca65c26f2843c55ece53",
+      "mime": "image/svg+xml"
+    }
+  }
+}
