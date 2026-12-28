@@ -18,6 +18,8 @@ JeanCarloEM
 
 [Mozilla Public License 2.0](LICENSE)
 
-## Identidade Nexo 1.0.0
+## Identidade visual
 
-O [manifesto](public/nexo/1.0.0/manifest.json) identifica os arquivos gráficos de uso institucional. A geração pertence a [site](https://github.com/Appmite/site/blob/dev/tools/nexo.py). O site verifica os hashes antes da publicação em sua própria origem. Este lote não disponibiliza uma versão da biblioteca nem habilita o domínio da CDN.
+O manifesto de [Élitro 2.0.0](public/elitro/2.0.0/manifest.json) identifica os arquivos gráficos de uso institucional. A geração pertence a [site](https://github.com/Appmite/site/blob/dev/tools/marca.py). O site verifica os hashes antes da publicação em sua própria origem. Este lote não disponibiliza uma versão da biblioteca nem habilita o domínio da CDN.
+
+O [manifesto histórico de Nexo 1.0.0](public/nexo/1.0.0/manifest.json) e as imagens dessa versão permanecem disponíveis nos caminhos originais.
